@@ -1,6 +1,6 @@
 {
   "name": "omp-superpowers",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "type": "module",
   "description": "Superpowers skills + using-superpowers bootstrap, native to oh-my-pi (omp).",
   "keywords": [
